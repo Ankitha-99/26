@@ -1,2 +1,14 @@
-# 26
-HTML-26
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankitha_profile_page2</title>
+</head>
+<body>
+    <h2> Welcome to page-2</h2>
+    <hr>
+    <p> information about Ankitha</p>
+    <a href="sample.html" target="_blank">Go to sample</a>
+</body>
+</html>
